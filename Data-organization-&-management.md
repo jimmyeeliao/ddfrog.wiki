@@ -28,7 +28,7 @@ Drylab: database, code, input files, output files...
 <br>
 Wetlab: sequences, experiment schedule, experiment results, experimental drugs amount counting...
 <br>
-HP: project planning, record photo & video, Questionnaire, Questionnaire answers, each record file or project... 
+HP: event planning, record photo & video, Questionnaire, Questionnaire answers, each record file of events... 
 
 ***
 
@@ -36,4 +36,10 @@ HP: project planning, record photo & video, Questionnaire, Questionnaire answers
 Must name in logic, not like these
 > unnamed file, unnamed file(1)
 <br>
-> sequence, sequence (1)
+Must put into the folder it should be 
+<br>
+Drylab: usually database we would save in .csv file
+<br>
+Wetlab: Sequence file must name obviously and let users can easily know which sequence it is.
+<br>
+HP: Must devide the photo of differents events. If you have some free times, please find out the pictures you want to put on the team wiki and rename it.
