@@ -30,7 +30,7 @@ The project I've joint in 2023 & 2024 iGEM:
 ***
 
 ## Links for everyone learning
-* Data organization & management
+* [Data organization & management](https://github.com/jimmyeeliao/ddfrog/wiki/Data-organization-&-management)
 * Design meeting slides
 * Design presentation slides
 * Methods to read papers/projects in a very short time
